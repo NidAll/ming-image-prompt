@@ -1,0 +1,45 @@
+{
+  "canvas_settings": {
+    "aspect_ratio": "3:4, 864 × 1152 px",
+    "ambient_lighting": "Soft diffused natural daylight falling evenly across heavy textured cold-press cotton watercolor paper, revealing dry-brush bristle drag, subtle wet-on-wet sumi ink blooms, opaque matte gouache pigment edges, and crisp hand-pressed vermilion ink stamp texture.",
+    "image_style": "Artisanal hand-drawn and hand-painted 3:4 exhibition poster blending expressive Japanese sumi-e dry-brush ink work, botanical gouache painting, and vintage woodblock print aesthetics. Contrasts sweeping raw dry-brush calligraphy, dip-pen italic script, carved linocut block uppercase, and fine hand-inked nib lettering."
+  },
+  "layers": [
+    {
+      "description": "Full-bleed heavy warm-cream handmade cold-press watercolor paper with visible deckled fiber texture, faint organic tea-wash staining near the corners, and an imperfectly hand-ruled charcoal ink border frame drawn with a slightly wavering ruling pen.",
+      "coordinates": "cx: 0.500, cy: 0.500, w: 1.000, h: 1.000",
+      "hierarchy_and_relation": "Base paper substrate and outer hand-drawn frame containing all painted and lettered layers.",
+      "color_specs": ["#F4ECDC", "#E8DCC4", "#24211D", "#C8B89A"]
+    },
+    {
+      "description": "Top header strip inside the hand-inked border. Left-aligned delicate hand-inked dip-pen uppercase text \"ATELIER KŌBŌ · KYOTO\"; right-aligned matching dip-pen notation \"AUTUMN FOLIO 2026\". Separated by a thin organic hand-drawn brush stroke rule that tapers gently at both ends.",
+      "coordinates": "cx: 0.500, cy: 0.068, w: 0.850, h: 0.045",
+      "hierarchy_and_relation": "Top artisan header aligned flush to the upper margin directly above the brush-calligraphy title.",
+      "color_specs": ["#2B2622", "#6E6254"]
+    },
+    {
+      "description": "Main headline painted in sweeping raw black dry-brush calligraphy with visible split-bristle streaks and organic ink splatters: \"WILD INK\". Beneath it in flowing sepia dip-pen cursive script: \"and paper echoes\". At the upper right, a small square hand-carved vermilion woodblock seal stamp with distressed edges reading \"02\" in bold white.",
+      "coordinates": "cx: 0.500, cy: 0.215, w: 0.850, h: 0.200",
+      "hierarchy_and_relation": "Primary expressive hand-lettered centerpiece anchored below the top header and slightly interacting with the upper branches of the central illustration.",
+      "color_specs": ["#171513", "#5A4636", "#C83E2B", "#F4ECDC"]
+    },
+    {
+      "description": "Central hand-painted botanical and wildlife illustration painted directly onto the cream paper: a gnarled wind-bent pine branch rendered in expressive black dry-brush sumi strokes and muted indigo-teal washes, with a poised kingfisher perched mid-branch painted in opaque cobalt, burnt-ochre, and terracotta gouache brushstrokes, surrounded by drifting ink-splatter mist, fine-nib botanical line-art leaves, and a large translucent pale-vermilion brush-painted sun circle behind the branch.",
+      "coordinates": "cx: 0.500, cy: 0.555, w: 0.840, h: 0.490",
+      "hierarchy_and_relation": "Dominant central visual subject centered between the brush title above and the closing footer below.",
+      "color_specs": ["#191816", "#234B6E", "#3B7A8C", "#D4652F", "#C83E2B", "#E6B89C", "#5E6B4C"]
+    },
+    {
+      "description": "Vertical hand-inked nib marginalia running downward along the right margin outside the pine branch in small hand-printed uppercase letters: \"HAND PULLED · MINERAL PIGMENT · COTTON RAG\".",
+      "coordinates": "cx: 0.915, cy: 0.560, w: 0.045, h: 0.400",
+      "hierarchy_and_relation": "Right-edge vertical margin note flanking the central painted pine branch without overlapping the subject.",
+      "color_specs": ["#6E6254", "#2B2622"]
+    },
+    {
+      "description": "Bottom exhibition footer grounded below a rough dry-brush horizontal divider stroke. Left side in bold hand-carved linocut block uppercase letters: \"GALLERY SHOWCASE\" above crisp hand-inked dates \"OCT 12 — DEC 20\". Right side: hand-drawn rectangular stamp box outlined in vermilion ink containing uneven carved uppercase letters \"ORIGINAL PRINTS\" above tiny dip-pen caption \"LIMITED HAND-SIGNED SERIES\".",
+      "coordinates": "cx: 0.500, cy: 0.895, w: 0.850, h: 0.125",
+      "hierarchy_and_relation": "Closing two-part footer aligned cleanly to the lower hand-ruled border beneath the central artwork.",
+      "color_specs": ["#1C1917", "#C83E2B", "#5A4636", "#F4ECDC"]
+    }
+  ]
+}
